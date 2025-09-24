@@ -1,0 +1,28 @@
+*{
+    font-size: 30px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+    font-family: "UnifrakturMaguntia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(to right, lightblue,grey);
+}
+
+p{
+    color: rgb(53, 26, 0);
+}
